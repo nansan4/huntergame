@@ -95,6 +95,15 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
+                },
+                {
+                    "name": "TempSubmit",
+                    "type": "Button",
+                    "id": "4974cbef-e2d5-45b7-962b-abb6ee2ad912",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
                 }
             ],
             "bindings": [
@@ -487,10 +496,21 @@
                     "name": "",
                     "id": "6bafb2c6-8cf5-4d02-b1d5-1cb69514b5e6",
                     "path": "<Keyboard>/backquote",
-                    "interactions": "",
+                    "interactions": "Press",
                     "processors": "",
                     "groups": "",
                     "action": "OpenConsole",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a3b84143-e650-4010-a689-419339dfad40",
+                    "path": "<Keyboard>/enter",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TempSubmit",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
