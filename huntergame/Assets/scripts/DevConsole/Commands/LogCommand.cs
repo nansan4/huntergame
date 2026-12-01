@@ -8,7 +8,6 @@ public class LogCommand : ConsoleCommand
 
         Debug.Log(logText);
 
-
         return true;
     }
 }
