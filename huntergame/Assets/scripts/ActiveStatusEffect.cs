@@ -9,9 +9,7 @@ public class ActiveStatusEffect : IComparable<ActiveStatusEffect>
     public float ExpiryTime { get; set; }
     public float NextTickTime { get; set; }
 
-    public ActiveStatusEffect(
-        StatusEffects effect,
-        BodyPart targetBodyPart)
+    public ActiveStatusEffect(StatusEffects effect, BodyPart targetBodyPart)
     {
         Effect = effect;
         TargetBodyPart = targetBodyPart;

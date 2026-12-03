@@ -109,8 +109,7 @@ public class StatusEffectManager : MonoBehaviour
             }
         }
     }
-    public void AddEffect(StatusEffects statusEffect,
-        BodyPart targetBodyPart = null)
+    public void AddEffect(StatusEffects statusEffect, BodyPart targetBodyPart = null)
     {
         for (int i = 0; i < existingEffectsList.Count; i++)
         {
@@ -157,9 +156,7 @@ public class StatusEffectManager : MonoBehaviour
 
         hasBuffListChanged = true;
     }
-    public void RemoveEffect(StatusEffects.StatusEffectType type,
-        BodyPart targetBodyPart = null,
-        bool triggerOnLeaveEffect = true) 
+    public void RemoveEffect(StatusEffects.StatusEffectType type, BodyPart targetBodyPart = null, bool triggerOnLeaveEffect = true) 
     {
         for (int i = existingEffectsList.Count - 1; i >= 0; i--)
         {

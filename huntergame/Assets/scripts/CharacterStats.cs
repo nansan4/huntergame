@@ -10,6 +10,8 @@ public class CharacterStats : MonoBehaviour
 
     public float stamina;
 
+    public float mana;
+
     public List<BodyPartSO> bodyPartData;
 
     private Dictionary<BodyPartType, BodyPart> bodyParts;
