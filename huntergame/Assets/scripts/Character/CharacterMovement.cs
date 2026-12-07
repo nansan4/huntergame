@@ -45,6 +45,9 @@ public class CharacterMovement : BaseMovement
     private bool wasGroundedLastFrame = false;                  // Denotes whether you were on the ground last frame or not
     private bool isGrounded = false;                            // Denotes whether you are on the ground or not
 
+    [Header("Player - Animation")]
+    [SerializeField] private float dampTime = 0.1f;
+
     // WALL STICK DEMO: Variables
     [Header("Player - WallStick Handling")]
     [SerializeField] private bool shouldHandleWallStick = false;    // Should we perform WallStick handling?
@@ -97,7 +100,8 @@ public class CharacterMovement : BaseMovement
         RotateCharacter();
 
         // Tell our animator our speed and falling state
-        animator.SetFloat("HorizontalSpeed", GetHorizontalRBVelocity().magnitude);
+        
+        animator.SetFloat("HorizontalSpeed", GetHorizontalRBVelocity().magnitude, dampTime, Time.deltaTime);
         animator.SetBool("IsFalling", (rigidbody.linearVelocity.y < 0f));
     }
 
